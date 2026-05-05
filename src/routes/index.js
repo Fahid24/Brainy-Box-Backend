@@ -10,6 +10,8 @@ import ordersRoutes from './orders.routes.js';
 import deliveriesRoutes from './deliveries.routes.js';
 import pathaoRoutes from './pathao.routes.js';
 import expensesRoutes from './expenses.routes.js';
+import costLotsRoutes from './costLots.routes.js';
+import notificationsRoutes from './notifications.routes.js';
 
 const router = Router();
 
@@ -43,5 +45,7 @@ router.use('/orders', ordersRoutes);
 router.use('/deliveries', deliveriesRoutes);
 router.use('/pathao', pathaoRoutes);
 router.use('/expenses', expensesRoutes);
+router.use('/cost-lots', costLotsRoutes);
+router.use('/notifications', notificationsRoutes);
 
 export default router;

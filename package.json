@@ -6,7 +6,9 @@
   "main": "src/index.js",
   "scripts": {
     "dev": "nodemon src/index.js",
-    "start": "node src/index.js"
+    "start": "node src/index.js",
+    "migrate:baseline": "node src/scripts/baselineMigrate.js",
+    "migrate:reset": "node src/scripts/baselineReset.js"
   },
   "dependencies": {
     "@woocommerce/woocommerce-rest-api": "^1.0.2",

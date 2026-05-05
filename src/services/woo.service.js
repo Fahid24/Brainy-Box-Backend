@@ -87,6 +87,11 @@ export async function fetchProduct(id) {
   return data;
 }
 
+export async function fetchProductVariations(productId) {
+  if (useMock()) return [];
+  return fetchAllPaginated(`products/${productId}/variations`, {});
+}
+
 export async function updateProduct(id, payload) {
   if (useMock()) return mock.updateProduct(id, payload);
   const { data } = await api.put(`products/${id}`, payload);
